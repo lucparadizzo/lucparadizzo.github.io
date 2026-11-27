@@ -6538,6 +6538,160 @@
         "ehFolha": true
     },
     {
+        "codigo": "11806",
+        "codigoPai": "118",
+        "descricao": "Outros serviços de apoio às atividades empresariais",
+        "nivel": 2,
+        "ehFolha": false
+    },
+    {
+        "codigo": "118061000",
+        "codigoPai": "11806",
+        "descricao": "Serviços de informação cadastral e análise de crédito",
+        "nivel": 3,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118062000",
+        "codigoPai": "11806",
+        "descricao": "Serviços de cobrança",
+        "nivel": 3,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118063",
+        "codigoPai": "11806",
+        "descricao": "Serviços de apoio às atividades empresariais por meio de telefone",
+        "nivel": 3,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118063100",
+        "codigoPai": "118063",
+        "descricao": "Serviços de call center",
+        "nivel": 4,
+        "ehFolha": true
+    },	
+    {
+        "codigo": "118063900",
+        "codigoPai": "118063",
+        "descricao": "Serviços de apoio às atividades empresariais por meio de telefone não classificados em subposições anteriores",
+        "nivel": 4,
+        "ehFolha": true
+    }, 
+    {
+        "codigo": "118064000",
+        "codigoPai": "11806",
+        "descricao": "Serviços combinados de escritório e apoio administrativo",
+        "nivel": 3,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118065",
+        "codigoPai": "11806",
+        "descricao": "Serviços especializados de apoio a escritório",
+        "nivel": 3,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118065100",
+        "codigoPai": "118065",
+        "descricao": "Serviços de fotocópias e outros serviços de reprodução de documentos",
+        "nivel": 4,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118065200",
+        "codigoPai": "118065",
+        "descricao": "Serviços de execução e envio de mala direta e de elaboração de listas de endereços",
+        "nivel": 4,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118065300",
+        "codigoPai": "118065",
+        "descricao": "Serviços de preparação de documentos",
+        "nivel": 4,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118065900",
+        "codigoPai": "118065",
+        "descricao": "Serviços especializados de apoio a escritório não classificados em subposições anteriores",
+        "nivel": 4,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118066",
+        "codigoPai": "11806",
+        "descricao": "Serviços de assistência e organização de convenções, feiras de negócios, exposições e outros eventos",
+        "nivel": 3,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118066100",
+        "codigoPai": "118066",
+        "descricao": "Serviços de assistência e organização de convenções",
+        "nivel": 4,
+        "ehFolha": true
+    },
+    {
+        "codigo": "118066200",
+        "codigoPai": "118066",
+        "descricao": "Serviços de assistência e organização de feiras de negócios",
+        "nivel": 4,
+        "ehFolha": true
+    },
+	{
+        "codigo": "118066300",
+        "codigoPai": "118066",
+        "descricao": "Serviços de assistência e organização de exposições e outros eventos",
+        "nivel": 4,
+        "ehFolha": true
+    },
+	{
+        "codigo": "118067000",
+        "codigoPai": "11806",
+        "descricao": "Serviços de jardinagem",
+        "nivel": 3,
+        "ehFolha": true
+    },
+	{
+        "codigo": "118068",
+        "codigoPai": "11806",
+        "descricao": "Serviços de agenciamento de modelos, artistas e atletas",
+        "nivel": 3,
+        "ehFolha": true
+    },
+	{
+        "codigo": "118068100",
+        "codigoPai": "118068",
+        "descricao": "Serviços de agenciamento de modelos",
+        "nivel": 4,
+        "ehFolha": true
+    },
+	{
+        "codigo": "118068200",
+        "codigoPai": "118068",
+        "descricao": "Serviços de agenciamento de artistas",
+        "nivel": 4,
+        "ehFolha": true
+    },
+	{
+        "codigo": "118068300",
+        "codigoPai": "118068",
+        "descricao": "Serviços de agenciamento de atletas",
+        "nivel": 4,
+        "ehFolha": true
+    },
+	{
+        "codigo": "118069000",
+        "codigoPai": "11806",
+        "descricao": "Serviços de apoio não classificados em subposições anteriores",
+        "nivel": 3,
+        "ehFolha": true
+    },
+    {
         "codigo": "119",
         "codigoPai": null,
         "descricao": "Serviços de apoio às atividades agropecuárias, silvicultura, pesca, aquicultura, extração mineral, eletricidade, gás e água",
